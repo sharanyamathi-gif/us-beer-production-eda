@@ -14,5 +14,5 @@ and excludes costs, profits and local demand.
 Data accessed through the TidyTuesday beer-production dataset:
 https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-03-31
 
-This project follows a supplied assignment starter notebook.
+This project follows a starter notebook.
 The analysis and report were completed as a learning project.
